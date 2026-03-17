@@ -1,0 +1,18 @@
+// console.log(regular());
+// function regular(){
+//     console.log("Hi I am a Regular Function");
+// }
+
+
+// console.log(arrow());
+// let arrow=()=>{
+//     console.log("Hi I am a arrow function");
+// }
+
+
+let str="Nikhil";
+let str1="verma";
+str="hi";
+str[0]="k";
+str.replace(str,"joy");
+console.log(str);
